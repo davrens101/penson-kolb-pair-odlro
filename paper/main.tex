@@ -39,6 +39,8 @@
 
 \title{Explicit positive-temperature pair long-range order in Penson-Kolb-Hubbard models}
 \author{Davis Rens\\
+\href{mailto:davisrens@gmail.com}{davisrens@gmail.com}\\
+% AFFILIATION: confirm with Davis at submission
 SuperMatics Inc.\\
 ORCID: \href{https://orcid.org/0000-0001-5839-5197}{0000-0001-5839-5197}}
 \date{November 21, 2026}
@@ -57,19 +59,21 @@ Does an idealized three-dimensional lattice electron model with on-site pair hop
 \item \emph{$\pi$-flux single-electron hopping ($\kappa \ne 0$, Theorem~\ref{thm:piflux}):} Nonzero hopping up to $|\kappa|/g = 0.50$ is certified at $U/g = 20.0$ ($T_0/g = 0.210$), extending prior $|\kappa|/g \le 10^{-4}$ bounds by more than three orders of magnitude.
 \end{enumerate}
 
-The proof works in a single finite-temperature pass rather than a compactness contradiction. At every temperature $T \le T_0$, a four-state dimer trial state bounds the pair-bond energy from below, a seven-site star operator norm bounds it from above, and a vacancy-conditioned entropy inequality constrains singly occupied sites. Combining those thermodynamic windows with a corrected Majorana reflection-positivity infrared bound (fixing a missing factor of two in Koma~\cite{koma2022}) and a Kennedy--Lieb--Shastry (KLS) sum rule certifies $\inf_{0 < T \le T_0} m_0^2(T) > 0$ via 50-digit outward-rounded interval arithmetic. Standard $0$-flux real hopping ($t \ne 0$) remains mathematically open: we exhibit three independent obstructions blocking Majorana reflection positivity, spin reflection positivity, and naive perturbation from $t = 0$. All statements concern idealized lattice fermion Hamiltonians and make no claim about physical materials or equilibrium superconductivity.
+The proof works in a single finite-temperature pass rather than a compactness contradiction. At every temperature $T \le T_0$, a four-state dimer trial state bounds the pair-bond energy from below, a seven-site star operator norm bounds it from above, and a vacancy-conditioned entropy inequality constrains singly occupied sites. Combining those thermodynamic windows with a corrected Majorana reflection-positivity infrared bound (fixing a missing factor of two in Koma~\cite{koma2022}) and a Kennedy--Lieb--Shastry (KLS) sum rule certifies $\inf_{0 < T \le T_0} m_0^2(T) > 0$ via 50-digit outward-rounded interval arithmetic.
+
+\paragraph{Scope and what is not shown.} Standard $0$-flux real hopping ($t \ne 0$) remains mathematically open: we exhibit three independent obstructions blocking Majorana reflection positivity, spin reflection positivity, and naive perturbation from $t = 0$. All statements concern pair correlation functions of idealized lattice fermion Hamiltonians; no upper bound on a critical temperature, no phase transition, and no physical material or equilibrium superconductivity is proved or claimed.
 
 \begin{table}[ht]
 \centering
 \small
 \caption{Results at a glance for three-dimensional Penson--Kolb--Hubbard (PKH) models on the full $4^{|\Lambda|}$-dimensional fermion Fock space. All numerical bounds are reproduced by \texttt{replay/replay.py} and verified against adversarial mutations by \texttt{replay/mutants.py}.}\label{tab:results-glance}
-\begin{tabular}{@{} >{\raggedright\arraybackslash}p{2.2cm} >{\raggedright\arraybackslash}p{2.85cm} >{\raggedright\arraybackslash}p{4.05cm} >{\raggedright\arraybackslash}p{2.25cm} >{\raggedright\arraybackslash}p{2.35cm} @{}}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{2.05cm} >{\raggedright\arraybackslash}p{3.35cm} >{\raggedright\arraybackslash}p{3.90cm} >{\raggedright\arraybackslash}p{2.15cm} >{\raggedright\arraybackslash}p{2.25cm} @{}}
 \toprule
 Claim / Regime & Condition / Scope & Certified Outcome & Status & Source \\
 \midrule
-Zero-hopping PKH ($t=0$) & $J>0$, $U/J \in [-0.5, 100]$, all $0 < T \le T_0$ & $T_0/J \in [0.155, 1.170]$; $m_0^2(T) \ge 1.175 \times 10^{-3}$ to $2.438 \times 10^{-3}$ & Proved + Certified & Theorem~\ref{thm:t0}, Table~\ref{tab:t0-floors} \\
-$\pi$-flux PKH ($\kappa \ne 0$) & $g>0$, $U \ge 0$, $|\kappa|/g \le 0.50$, all $0 < T \le T_0$ & $T_0/g \in [0.045, 0.590]$; $m_0^2(T) \ge 6.505 \times 10^{-6}$ to $1.164 \times 10^{-3}$ & Proved + Certified & Theorem~\ref{thm:piflux}, Table~\ref{tab:piflux-floors} \\
-Corrected Gaussian domination & $g>0$, $U \in \bbR$, $\kappa \in \bbR$, $\beta > 0$, $p \ne Q$ & $\mathfrak{b}_p \le (\beta g E_{p+Q})^{-1}$ (fixes $1/2$ slip in~\cite{koma2022}; 4-site ED ratio $1.329 > 1$) & Proved + ED & Theorem~\ref{thm:rp-gd}, Table~\ref{tab:koma-counter} \\
+Zero-hopping PKH ($t=0$) & $J>0$, 6 certified $U/J \in \{-0.5, 0,$\newline$1, 4, 10, 100\}$ (general $U \in \bbR$ when $m_{\mathrm{floor}}^2 > 0$), $0 < T \le T_0$ & $T_0/J \in [0.155, 1.170]$; $m_0^2(T) \ge 1.1750 \times 10^{-3}$ to $2.4383 \times 10^{-3}$ & Proved + Certified & Theorem~\ref{thm:t0}, Table~\ref{tab:t0-floors} \\
+$\pi$-flux PKH ($\kappa \ne 0$) & $g>0$, $U \ge 0$, 9 certified $(U/g, |\kappa|/g)$ pairs up to $|\kappa|/g = 0.50$ (at $U/g = 20$), $0 < T \le T_0$ & $T_0/g \in [0.045, 0.590]$; $m_0^2(T) \ge 6.5047 \times 10^{-6}$ to $1.1635 \times 10^{-3}$ & Proved + Certified & Theorem~\ref{thm:piflux}, Table~\ref{tab:piflux-floors} \\
+Corrected Gaussian domination & $\pi$-flux (or $\kappa=0$) on even-side 3D torus with anti-periodic hopping BCs; $g>0$, $U, \kappa \in \bbR$, $\beta > 0$, $p \ne Q$ & $\mathfrak{b}_p \le (\beta g E_{p+Q})^{-1}$ (fixes $1/2$ slip in~\cite{koma2022}; 4-site ED ratio $1.329 > 1$) & Proved + ED & Theorem~\ref{thm:rp-gd}, Table~\ref{tab:koma-counter} \\
 $0$-flux real hopping ($t \ne 0$) & $2\times 2$ plaquette / cubic lattice, $t \ne 0$ & Fails Majorana RP ($\lambda_{\min} = -0.146, -1.667 < 0$); spin RP \& contours blocked & Obstructions proved; ODLRO open & Section~\ref{sec:obstructions}, Prop.~\ref{prop:obs-rp} \\
 \bottomrule
 \end{tabular}
@@ -78,7 +82,7 @@ $0$-flux real hopping ($t \ne 0$) & $2\times 2$ plaquette / cubic lattice, $t \n
 \begin{figure}[ht]
 \centering
 \includegraphics[width=\linewidth]{figures/pkh_mechanism.pdf}
-\caption{Overview of the single-shot certification pipeline and flux dichotomy on the full $4^{|\Lambda|}$-dimensional fermion Fock space. Left: local decomposition $\calF_x = \calP_x \oplus \calV_x$ (Lemma~\ref{lem:pair-algebra}) and why $\pi$-flux hopping preserves Majorana reflection positivity across coordinate cuts whereas $0$-flux real hopping breaks uniform bond signs (Theorem~\ref{thm:rp-gd}, Proposition~\ref{prop:obs-rp}). Right: the five analytic and interval-arithmetic stages linking the four-state dimer trial bound (Lemma~\ref{lem:dimer}), seven-site star bound (Lemma~\ref{lem:star}), entropy/vacancy bounds (Lemmas~\ref{lem:entropy}--\ref{lem:vacancy}), and KLS sum rule (Proposition~\ref{prop:kls}) into a uniform condensate floor $\inf_{0 < T \le T_0} m_0^2(T) > 0$.}\label{fig:pkh-mechanism}
+\caption{Overview of the single-shot certification pipeline and flux dichotomy on the full $4^{|\Lambda|}$-dimensional fermion Fock space. Left: local decomposition $\calF_x = \calP_x \oplus \calV_x$ (Lemma~\ref{lem:pair-algebra}) and why $\pi$-flux hopping preserves Majorana reflection positivity across coordinate cuts whereas $0$-flux real hopping breaks uniform bond signs (Theorem~\ref{thm:rp-gd}, Proposition~\ref{prop:obs-rp}). Right: the five analytic and interval-arithmetic stages linking the four-state dimer trial bound (Lemma~\ref{lem:dimer}), seven-site star bound (Lemma~\ref{lem:star}), entropy/vacancy bounds (Lemmas~\ref{lem:entropy} and~\ref{lem:vacancy}), and KLS sum rule (Proposition~\ref{prop:kls}) into a uniform condensate floor $\inf_{0 < T \le T_0} m_0^2(T) > 0$.}\label{fig:pkh-mechanism}
 \end{figure}
 
 \begin{figure}[ht]

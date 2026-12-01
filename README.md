@@ -64,7 +64,9 @@ not formalise the analytic or thermodynamic arguments that carry the theorems.
 | `paper/main.pdf` | The released manuscript, 28 pages. |
 | `paper/main.tex` | The LaTeX source that produces that PDF. |
 | `paper/refs.bib` | The bibliography. |
+| `paper/figures/` | Figure generator (`make_figures.py`) and PDF/PNG figures (`pkh_mechanism`, `pkh_results`). |
 | `BUILD.md` | How the PDF is built, with the compiler version, the fixed epoch and the observed log counts. |
+| `CHANGES-READABLE.md` | Summary of the readable revision, added figures, and verbatim environment check. |
 | `replay/README.md` | What each replay script checks, how to run it and its byte custody. |
 | `replay/replay.py` | The Brillouin-zone interval enclosures, the fifteen floor rows, the exact finite-Fock-space identities, the exact diagonalisations, the ring and plaquette comparisons. |
 | `replay/mutants.py` | Five semantic mutations, one per claim class, each of which must be rejected. |
@@ -75,9 +77,10 @@ not formalise the analytic or thermodynamic arguments that carry the theorems.
 | `LICENSE` | Apache-2.0 for the code, CC-BY-4.0 for the manuscript, as stated in its first lines. |
 | `.github/workflows/ci.yml` | The two hosted jobs described below. |
 
-`paper/main.tex` differs from the admitted reviewed source only on its two DOI macros,
-`\paperdoi` and `\suppdoi`, which carry the archival identifiers of this release. `paper/refs.bib`
-is unchanged. `replay/` is unchanged, and its own `SHA256SUMS` still verifies.
+`paper/main.tex` adds the plain-language Overview, Table 1, Figures 1--2, and Appendix A proof
+relocation over the v1.0.0 source (`origin/main`), preserving every theorem, lemma, proposition,
+remark, and proof environment verbatim (see [`CHANGES-READABLE.md`](CHANGES-READABLE.md)).
+`paper/refs.bib` is unchanged. `replay/` is unchanged, and its own `SHA256SUMS` still verifies.
 
 ## Reproduce
 
@@ -112,10 +115,10 @@ cd paper
 SOURCE_DATE_EPOCH=1795132800 tectonic -X compile --keep-logs main.tex
 ```
 
-Tectonic 0.17.0 with that fixed epoch reproduces the released PDF byte for byte (SHA-256
-`f86e1d4561c23b41c97019e0f7848f75ad67fc68490b972bca247a4c4528bfc1`); the log has no overfull box,
-no undefined reference, no warning and three underfull boxes documented in
-[`paper/BUILD.md`](paper/BUILD.md).
+Tectonic 0.17.0 with that fixed epoch reproduces the built PDF byte for byte (SHA-256
+`841b3c1a326b623400845190122b5ff9df5e4f864aac17afbfac11c2d3180af2`); the log has no overfull box,
+no undefined reference, no warning and four underfull boxes documented in
+[`BUILD.md`](BUILD.md).
 
 ### Continuous integration
 

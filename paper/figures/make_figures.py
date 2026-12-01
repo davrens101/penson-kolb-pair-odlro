@@ -315,7 +315,7 @@ def make_mechanism_figure() -> None:
         "4. Seven-site star norm",
         r"Exact eigenvalue on $S=3$ sector:"
         + "\n"
-        + r"$\max \|\mathcal{O}_x^{\mathrm{star}}\| = 2\sqrt{3}$ on $\mathcal{P}_x$, $0$ on $\mathcal{V}_x$"
+        + r"$\|\mathcal{O}_x^{\mathrm{star}}\| = 2\sqrt{3}$ on $\mathcal{P}_x$, $0$ on $\mathcal{V}_x$"
         + "\n"
         + r"$\Rightarrow$ upper bound $\mathcal{E}_1(\beta) \leq \frac{1-r}{\sqrt{3}}$",
         LIGHT_BG,
@@ -339,7 +339,7 @@ def make_mechanism_figure() -> None:
         + "\n"
         + r"over $E \in [\mathcal{E}_1^{\mathrm{lo}}, \mathcal{E}_1^{\mathrm{hi}}]$. Directed rounding down proves $\inf_{0 < T \leq T_0} m_0^2(T) \geq m_{\mathrm{floor}}^2 > 0$"
         + "\n"
-        + r"simultaneously for all $\beta \geq \beta_0$ across 15 regimes: $t=0$ ($U/J \in [-0.5, 100]$) & $\pi$-flux ($|\kappa|/g \leq 0.50$).",
+        + r"simultaneously for all $\beta \geq \beta_0$ across 15 certified points: 6 at $t=0$ and 9 $\pi$-flux ($|\kappa|/g \leq 0.50$).",
         PALE_GREEN,
         GREEN,
         title_color="#065F46",
