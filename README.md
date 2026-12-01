@@ -8,7 +8,7 @@ Davis Rens, SuperMatics Inc., [ORCID 0000-0001-5839-5197](https://orcid.org/0000
 | Preprint | [10.5281/zenodo.24428099](https://doi.org/10.5281/zenodo.24428099) |
 | Replay supplement | [10.5281/zenodo.24428101](https://doi.org/10.5281/zenodo.24428101) |
 | Version | 1.0.0, 21 November 2026 |
-| Manuscript | [`paper/main.pdf`](paper/main.pdf), 24 pages |
+| Manuscript | [`paper/main.pdf`](paper/main.pdf), 28 pages |
 
 This repository is the tagged release tree of that preprint. It holds the reviewed manuscript
 source, the released PDF and the complete replay supplement, pinned byte for byte through
@@ -61,7 +61,7 @@ not formalise the analytic or thermodynamic arguments that carry the theorems.
 
 | Path | What it is |
 | --- | --- |
-| `paper/main.pdf` | The released manuscript, 24 pages. |
+| `paper/main.pdf` | The released manuscript, 28 pages. |
 | `paper/main.tex` | The LaTeX source that produces that PDF. |
 | `paper/refs.bib` | The bibliography. |
 | `BUILD.md` | How the PDF is built, with the compiler version, the fixed epoch and the observed log counts. |
@@ -113,7 +113,7 @@ SOURCE_DATE_EPOCH=1795132800 tectonic -X compile --keep-logs main.tex
 ```
 
 Tectonic 0.17.0 with that fixed epoch reproduces the released PDF byte for byte (SHA-256
-`35b60cbbe38801a5a2e38f4dee8cf9b1ec025a7854bd11e1df770cf107613b57`); the log has no overfull box,
+`f86e1d4561c23b41c97019e0f7848f75ad67fc68490b972bca247a4c4528bfc1`); the log has no overfull box,
 no undefined reference, no warning and three underfull boxes documented in
 [`paper/BUILD.md`](paper/BUILD.md).
 
@@ -123,7 +123,7 @@ no undefined reference, no warning and three underfull boxes documented in
 `MANIFEST.sha256` and `replay/SHA256SUMS`, installs the pinned NumPy, SciPy, mpmath and sympy,
 and runs `run_all.py`, that is `replay.py` followed by `mutants.py`. The `paper` job builds the
 manuscript with the epoch above, requires zero overfull boxes, zero undefined references, zero
-warnings and exactly 24 pages, and requires the paper and supplement DOIs in the built PDF.
+warnings and exactly 28 pages, and requires the paper and supplement DOIs in the built PDF.
 
 ## Byte custody
 

@@ -59,7 +59,7 @@ jobs:
           grep -qF 'https://doi.org/10.5281/zenodo.24428099' urls.txt
           grep -qF 'https://doi.org/10.5281/zenodo.24428101' urls.txt
           grep -qF 'https://orcid.org/0000-0001-5839-5197' urls.txt
-          pdfinfo main.pdf | grep -qE '^Pages:[[:space:]]+24$'
+          pdfinfo main.pdf | grep -qE '^Pages:[[:space:]]+28$'
           echo "underfull boxes: $(grep -c 'Underfull' main.log || true)"
       - uses: actions/upload-artifact@v4
         with:
