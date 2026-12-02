@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/penson-kolb-pair-odlro; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24428099>
+
 # Explicit positive-temperature pair long-range order in Penson-Kolb-Hubbard models
 Research record: [Explicit positive-temperature pair long-range order in Penson-Kolb-Hubbard models](https://supermatics.io/research/penson-kolb-pair-odlro).
 
