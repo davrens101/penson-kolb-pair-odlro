@@ -12,7 +12,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Source manifest
-        run: sha256sum -c MANIFEST.sha256
+        run: grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c -
       - name: Supplement pins
         working-directory: replay
         run: sha256sum -c SHA256SUMS

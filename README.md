@@ -1,6 +1,6 @@
 Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
-README.md and CITATION.cff were edited after release and are excluded from this check.
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24428099>
 
@@ -140,7 +140,7 @@ Every released file is a copy of reviewed bytes, and `MANIFEST.sha256` plus `rep
 pin all of them except the two manifests themselves:
 
 ```sh
-grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff)$' MANIFEST.sha256 | sha256sum -c -
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c -
 (cd replay && sha256sum -c SHA256SUMS)
 ```
 
