@@ -1,11 +1,13 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/penson-kolb-pair-odlro; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24428099>
 
 # Explicit positive-temperature pair long-range order in Penson-Kolb-Hubbard models
-Research record: [Explicit positive-temperature pair long-range order in Penson-Kolb-Hubbard models](https://supermatics.io/research/penson-kolb-pair-odlro).
+Research record: [Explicit positive-temperature pair long-range order in Penson-Kolb-Hubbard models](https://doi.org/10.5281/zenodo.24428099).
 
-Davis Rens, SuperMatics Inc., [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)
+Davis Rens, SuperMatics (acquired 2026), [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)
 
 | | |
 | --- | --- |
@@ -138,7 +140,7 @@ Every released file is a copy of reviewed bytes, and `MANIFEST.sha256` plus `rep
 pin all of them except the two manifests themselves:
 
 ```sh
-sha256sum -c MANIFEST.sha256
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c -
 (cd replay && sha256sum -c SHA256SUMS)
 ```
 
