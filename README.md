@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24428099>
-
 # Explicit positive-temperature pair long-range order in Penson-Kolb-Hubbard models
+
+Replay finite checks for positive-temperature pair long-range order in the specified Penson–Kolb–Hubbard models.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `(cd replay && python -B run_all.py)`.
+
 Research record: [Explicit positive-temperature pair long-range order in Penson-Kolb-Hubbard models](https://doi.org/10.5281/zenodo.24428099).
 
 Davis Rens, SuperMatics (acquired 2026), [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)
@@ -159,3 +160,7 @@ the full Apache-2.0 text follows.
 AI agents generated proofs, certificates, code, and manuscript drafts and edits under D. Rens'
 direction and review. A separate AI review of the repaired draft returned PASS with seven fixes
 applied. This preprint has not been peer reviewed.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
